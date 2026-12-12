@@ -1,10 +1,10 @@
 # C++ Circle Rasterization and Best-Fit Circle
 
-**Candidate:** Yuva [full name]
+**Candidate:** Yuvanesh Sv
 
 ## Development Environment
-- OS: Windows [version]
-- IDE: Visual Studio [version]
+- OS: Windows 11 (64-bit)
+- IDE: Microsoft Visual Studio Community 2026
 - Toolset: MSVC v145
 - Language: C++
 
